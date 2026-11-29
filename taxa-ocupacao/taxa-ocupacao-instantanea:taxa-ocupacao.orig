@@ -361,11 +361,11 @@
                         <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">158.33%</span>
-                        <span class="leitos-status">19 / 12</span>
+                        <span class="porcentagem">150%</span>
+                        <span class="leitos-status">18 / 12</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="158.33%" width="158.33%"></div>
+                        <div class="barra-progresso-fill" data-width="150%" width="150%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -481,11 +481,11 @@
                         <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">28%</span>
-                        <span class="leitos-status">7 / 25</span>
+                        <span class="porcentagem">32%</span>
+                        <span class="leitos-status">8 / 25</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="28%" width="28%"></div>
+                        <div class="barra-progresso-fill" data-width="32%" width="32%"></div>
                     </div>
                 </div>
                         </section>
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 29/11/2026 08:45:00</small>
+        <small>Atualizado em: 29/11/2026 09:00:00</small>
     </div>
 
     <div id="refresh-progress">
