@@ -351,8 +351,8 @@
             <div class="header-unidade">
                 <h2>Unidades de Internação</h2>
                 <div class="valores-indicadores">
-                    <span class="quantidade-pac-leito">144/182</span>
-                    <strong class="unidade-estavel">79.12%</strong>
+                    <span class="quantidade-pac-leito">145/182</span>
+                    <strong class="unidade-estavel">79.67%</strong>
                 </div>
             </div>
             <div class="grid-indicadores">
@@ -469,11 +469,11 @@
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">55.17%</span>
-                        <span class="leitos-status">16 / 29</span>
+                        <span class="porcentagem">58.62%</span>
+                        <span class="leitos-status">17 / 29</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="55.17%" width="55.17%"></div>
+                        <div class="barra-progresso-fill" data-width="58.62%" width="58.62%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -528,11 +528,11 @@
                         <span class="setor-nome">CGBP - CASA DA GESTANTE BEBÊ E PUÉRPERA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">61.29%</span>
-                        <span class="leitos-status">19 / 31</span>
+                        <span class="porcentagem">64.52%</span>
+                        <span class="leitos-status">20 / 31</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="61.29%" width="61.29%"></div>
+                        <div class="barra-progresso-fill" data-width="64.52%" width="64.52%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -564,11 +564,11 @@
                         <span class="setor-nome">PRONTO ATENDIMENTO PEDIÁTRICO REFERENCIADO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">14.29%</span>
-                        <span class="leitos-status">1 / 7</span>
+                        <span class="porcentagem">0%</span>
+                        <span class="leitos-status">0 / 7</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="14.29%" width="14.29%"></div>
+                        <div class="barra-progresso-fill" data-width="0%" width="0%"></div>
                     </div>
                 </div>
                         </section>
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 29/11/2026 12:15:00</small>
+        <small>Atualizado em: 29/11/2026 12:30:01</small>
     </div>
 
     <div id="refresh-progress">
