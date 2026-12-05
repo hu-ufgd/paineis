@@ -361,11 +361,11 @@
                         <span class="setor-nome">AC - ALOJAMENTO CONJUNTO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">116.67%</span>
-                        <span class="leitos-status">28 / 24</span>
+                        <span class="porcentagem">120.83%</span>
+                        <span class="leitos-status">29 / 24</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="116.67%" width="116.67%"></div>
+                        <div class="barra-progresso-fill" data-width="120.83%" width="120.83%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -457,11 +457,11 @@
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">58.62%</span>
-                        <span class="leitos-status">17 / 29</span>
+                        <span class="porcentagem">55.17%</span>
+                        <span class="leitos-status">16 / 29</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="58.62%" width="58.62%"></div>
+                        <div class="barra-progresso-fill" data-width="55.17%" width="55.17%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -504,23 +504,23 @@
                         <span class="setor-nome">CENTRO OBSTÉTRICO - SALA DE ADMISSÃO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">125%</span>
-                        <span class="leitos-status">5 / 4</span>
+                        <span class="porcentagem">100%</span>
+                        <span class="leitos-status">4 / 4</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="125%" width="125%"></div>
+                        <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
                     </div>
                 </div>
-                                <div class="card status-estavel">
+                                <div class="card status-alerta">
                     <div class="card-header">
                         <span class="setor-nome">PAGO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">80%</span>
-                        <span class="leitos-status">8 / 10</span>
+                        <span class="porcentagem">90%</span>
+                        <span class="leitos-status">9 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="80%" width="80%"></div>
+                        <div class="barra-progresso-fill" data-width="90%" width="90%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 05/12/2026 16:30:01</small>
+        <small>Atualizado em: 05/12/2026 16:45:00</small>
     </div>
 
     <div id="refresh-progress">
