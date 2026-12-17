@@ -351,11 +351,23 @@
             <div class="header-unidade">
                 <h2>Unidades de Internação</h2>
                 <div class="valores-indicadores">
-                    <span class="quantidade-pac-leito">151/182</span>
-                    <strong class="unidade-alerta">82.97%</strong>
+                    <span class="quantidade-pac-leito">152/182</span>
+                    <strong class="unidade-alerta">83.52%</strong>
                 </div>
             </div>
             <div class="grid-indicadores">
+                                <div class="card status-critico">
+                    <div class="card-header">
+                        <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">108.33%</span>
+                        <span class="leitos-status">13 / 12</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="108.33%" width="108.33%"></div>
+                    </div>
+                </div>
                                 <div class="card status-critico">
                     <div class="card-header">
                         <span class="setor-nome">UCI - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL</span>
@@ -430,18 +442,6 @@
                 </div>
                                 <div class="card status-alerta">
                     <div class="card-header">
-                        <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">91.67%</span>
-                        <span class="leitos-status">11 / 12</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="91.67%" width="91.67%"></div>
-                    </div>
-                </div>
-                                <div class="card status-alerta">
-                    <div class="card-header">
                         <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
                     </div>
                     <div class="card-body">
@@ -481,11 +481,11 @@
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">41.38%</span>
-                        <span class="leitos-status">12 / 29</span>
+                        <span class="porcentagem">37.93%</span>
+                        <span class="leitos-status">11 / 29</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="41.38%" width="41.38%"></div>
+                        <div class="barra-progresso-fill" data-width="37.93%" width="37.93%"></div>
                     </div>
                 </div>
                         </section>
@@ -494,8 +494,8 @@
             <div class="header-unidade">
                 <h2 class="titulo-unidade">Unidades de Observação</h2>
                 <div class="valores-indicadores">
-                    <span class="quantidade-pac-leito">35/64</span>
-                    <strong class="unidade-estavel">54.69%</strong>
+                    <span class="quantidade-pac-leito">36/64</span>
+                    <strong class="unidade-estavel">56.25%</strong>
                 </div>
             </div>            
             <div class="grid-indicadores">
@@ -504,11 +504,11 @@
                         <span class="setor-nome">PAGO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">110%</span>
-                        <span class="leitos-status">11 / 10</span>
+                        <span class="porcentagem">120%</span>
+                        <span class="leitos-status">12 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="110%" width="110%"></div>
+                        <div class="barra-progresso-fill" data-width="120%" width="120%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -549,18 +549,6 @@
                 </div>
                                 <div class="card status-estavel">
                     <div class="card-header">
-                        <span class="setor-nome">CENTRO OBSTÉTRICO - SALA DE ADMISSÃO</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">0%</span>
-                        <span class="leitos-status">0 / 4</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="0%" width="0%"></div>
-                    </div>
-                </div>
-                                <div class="card status-estavel">
-                    <div class="card-header">
                         <span class="setor-nome">POSTO DE SUPORTE AMBULATORIAL</span>
                     </div>
                     <div class="card-body">
@@ -571,12 +559,24 @@
                         <div class="barra-progresso-fill" data-width="0%" width="0%"></div>
                     </div>
                 </div>
+                                <div class="card status-estavel">
+                    <div class="card-header">
+                        <span class="setor-nome">CENTRO OBSTÉTRICO - SALA DE ADMISSÃO</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">0%</span>
+                        <span class="leitos-status">0 / 4</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="0%" width="0%"></div>
+                    </div>
+                </div>
                         </section>
 
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 16/12/2026 23:15:00</small>
+        <small>Atualizado em: 16/12/2026 23:30:00</small>
     </div>
 
     <div id="refresh-progress">
