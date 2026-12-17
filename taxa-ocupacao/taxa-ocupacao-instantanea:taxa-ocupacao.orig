@@ -442,18 +442,6 @@
                 </div>
                                 <div class="card status-alerta">
                     <div class="card-header">
-                        <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">88%</span>
-                        <span class="leitos-status">22 / 25</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="88%" width="88%"></div>
-                    </div>
-                </div>
-                                <div class="card status-alerta">
-                    <div class="card-header">
                         <span class="setor-nome">AC - ALOJAMENTO CONJUNTO</span>
                     </div>
                     <div class="card-body">
@@ -462,6 +450,18 @@
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="87.50%" width="87.50%"></div>
+                    </div>
+                </div>
+                                <div class="card status-alerta">
+                    <div class="card-header">
+                        <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">84%</span>
+                        <span class="leitos-status">21 / 25</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="84%" width="84%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -481,11 +481,11 @@
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">37.93%</span>
-                        <span class="leitos-status">11 / 29</span>
+                        <span class="porcentagem">41.38%</span>
+                        <span class="leitos-status">12 / 29</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="37.93%" width="37.93%"></div>
+                        <div class="barra-progresso-fill" data-width="41.38%" width="41.38%"></div>
                     </div>
                 </div>
                         </section>
@@ -504,11 +504,11 @@
                         <span class="setor-nome">PAGO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">140%</span>
-                        <span class="leitos-status">14 / 10</span>
+                        <span class="porcentagem">150%</span>
+                        <span class="leitos-status">15 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="140%" width="140%"></div>
+                        <div class="barra-progresso-fill" data-width="150%" width="150%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -564,11 +564,11 @@
                         <span class="setor-nome">PRONTO ATENDIMENTO PEDIÁTRICO REFERENCIADO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">28.57%</span>
-                        <span class="leitos-status">2 / 7</span>
+                        <span class="porcentagem">14.29%</span>
+                        <span class="leitos-status">1 / 7</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="28.57%" width="28.57%"></div>
+                        <div class="barra-progresso-fill" data-width="14.29%" width="14.29%"></div>
                     </div>
                 </div>
                         </section>
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 17/12/2026 09:15:00</small>
+        <small>Atualizado em: 17/12/2026 09:30:01</small>
     </div>
 
     <div id="refresh-progress">
