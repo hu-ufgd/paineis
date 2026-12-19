@@ -351,8 +351,8 @@
             <div class="header-unidade">
                 <h2>Unidades de Internação</h2>
                 <div class="valores-indicadores">
-                    <span class="quantidade-pac-leito">138/182</span>
-                    <strong class="unidade-estavel">75.82%</strong>
+                    <span class="quantidade-pac-leito">136/182</span>
+                    <strong class="unidade-estavel">74.73%</strong>
                 </div>
             </div>
             <div class="grid-indicadores">
@@ -454,18 +454,6 @@
                 </div>
                                 <div class="card status-estavel">
                     <div class="card-header">
-                        <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">40%</span>
-                        <span class="leitos-status">10 / 25</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="40%" width="40%"></div>
-                    </div>
-                </div>
-                                <div class="card status-estavel">
-                    <div class="card-header">
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
@@ -474,6 +462,18 @@
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="37.93%" width="37.93%"></div>
+                    </div>
+                </div>
+                                <div class="card status-estavel">
+                    <div class="card-header">
+                        <span class="setor-nome">CLÍNICA CIRÚRGICA</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">32%</span>
+                        <span class="leitos-status">8 / 25</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="32%" width="32%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -494,8 +494,8 @@
             <div class="header-unidade">
                 <h2 class="titulo-unidade">Unidades de Observação</h2>
                 <div class="valores-indicadores">
-                    <span class="quantidade-pac-leito">40/64</span>
-                    <strong class="unidade-estavel">62.50%</strong>
+                    <span class="quantidade-pac-leito">41/64</span>
+                    <strong class="unidade-estavel">64.06%</strong>
                 </div>
             </div>            
             <div class="grid-indicadores">
@@ -516,11 +516,11 @@
                         <span class="setor-nome">PAGO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">110%</span>
-                        <span class="leitos-status">11 / 10</span>
+                        <span class="porcentagem">120%</span>
+                        <span class="leitos-status">12 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="110%" width="110%"></div>
+                        <div class="barra-progresso-fill" data-width="120%" width="120%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 19/12/2026 11:30:00</small>
+        <small>Atualizado em: 19/12/2026 11:45:00</small>
     </div>
 
     <div id="refresh-progress">
