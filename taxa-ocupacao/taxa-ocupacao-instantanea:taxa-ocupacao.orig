@@ -358,26 +358,14 @@
             <div class="grid-indicadores">
                                 <div class="card status-critico">
                     <div class="card-header">
-                        <span class="setor-nome">UTI NEONATAL</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">110%</span>
-                        <span class="leitos-status">11 / 10</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="110%" width="110%"></div>
-                    </div>
-                </div>
-                                <div class="card status-critico">
-                    <div class="card-header">
                         <span class="setor-nome">UCI - UNIDADE DE CUIDADOS INTERMEDIÁRIOS NEONATAL</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">106.67%</span>
-                        <span class="leitos-status">16 / 15</span>
+                        <span class="porcentagem">113.33%</span>
+                        <span class="leitos-status">17 / 15</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="106.67%" width="106.67%"></div>
+                        <div class="barra-progresso-fill" data-width="113.33%" width="113.33%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -387,6 +375,18 @@
                     <div class="card-body">
                         <span class="porcentagem">100%</span>
                         <span class="leitos-status">6 / 6</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
+                    </div>
+                </div>
+                                <div class="card status-critico">
+                    <div class="card-header">
+                        <span class="setor-nome">UTI NEONATAL</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">100%</span>
+                        <span class="leitos-status">10 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
@@ -430,11 +430,11 @@
                 </div>
                                 <div class="card status-alerta">
                     <div class="card-header">
-                        <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
+                        <span class="setor-nome">AC - ALOJAMENTO CONJUNTO</span>
                     </div>
                     <div class="card-body">
                         <span class="porcentagem">83.33%</span>
-                        <span class="leitos-status">10 / 12</span>
+                        <span class="leitos-status">20 / 24</span>
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="83.33%" width="83.33%"></div>
@@ -442,11 +442,11 @@
                 </div>
                                 <div class="card status-alerta">
                     <div class="card-header">
-                        <span class="setor-nome">AC - ALOJAMENTO CONJUNTO</span>
+                        <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
                     </div>
                     <div class="card-body">
                         <span class="porcentagem">83.33%</span>
-                        <span class="leitos-status">20 / 24</span>
+                        <span class="leitos-status">10 / 12</span>
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="83.33%" width="83.33%"></div>
@@ -513,7 +513,7 @@
                 </div>
                                 <div class="card status-estavel">
                     <div class="card-header">
-                        <span class="setor-nome">CPN - CENTRO DE PARTO NORMAL</span>
+                        <span class="setor-nome">POSTO DE SUPORTE AMBULATORIAL</span>
                     </div>
                     <div class="card-body">
                         <span class="porcentagem">66.67%</span>
@@ -525,7 +525,7 @@
                 </div>
                                 <div class="card status-estavel">
                     <div class="card-header">
-                        <span class="setor-nome">POSTO DE SUPORTE AMBULATORIAL</span>
+                        <span class="setor-nome">CPN - CENTRO DE PARTO NORMAL</span>
                     </div>
                     <div class="card-body">
                         <span class="porcentagem">66.67%</span>
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 21/12/2026 16:30:00</small>
+        <small>Atualizado em: 21/12/2026 16:45:00</small>
     </div>
 
     <div id="refresh-progress">
