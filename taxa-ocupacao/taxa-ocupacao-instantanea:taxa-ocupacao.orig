@@ -421,11 +421,11 @@
                         <span class="setor-nome">CLÍNICA MÉDICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">91.18%</span>
-                        <span class="leitos-status">31 / 34</span>
+                        <span class="porcentagem">88.24%</span>
+                        <span class="leitos-status">30 / 34</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="91.18%" width="91.18%"></div>
+                        <div class="barra-progresso-fill" data-width="88.24%" width="88.24%"></div>
                     </div>
                 </div>
                                 <div class="card status-alerta">
@@ -481,11 +481,11 @@
                         <span class="setor-nome">CLÍNICA PEDIÁTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">31.03%</span>
-                        <span class="leitos-status">9 / 29</span>
+                        <span class="porcentagem">34.48%</span>
+                        <span class="leitos-status">10 / 29</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="31.03%" width="31.03%"></div>
+                        <div class="barra-progresso-fill" data-width="34.48%" width="34.48%"></div>
                     </div>
                 </div>
                         </section>
@@ -576,7 +576,7 @@
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 22/12/2026 20:45:00</small>
+        <small>Atualizado em: 22/12/2026 21:00:01</small>
     </div>
 
     <div id="refresh-progress">
