@@ -361,20 +361,20 @@
                         <span class="setor-nome">CLÍNICA OBSTÉTRICA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">150%</span>
-                        <span class="leitos-status">18 / 12</span>
+                        <span class="porcentagem">141.67%</span>
+                        <span class="leitos-status">17 / 12</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="150%" width="150%"></div>
+                        <div class="barra-progresso-fill" data-width="141.67%" width="141.67%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
                     <div class="card-header">
-                        <span class="setor-nome">UTI ADULTO - B</span>
+                        <span class="setor-nome">CLÍNICA MÉDICA</span>
                     </div>
                     <div class="card-body">
                         <span class="porcentagem">100%</span>
-                        <span class="leitos-status">8 / 8</span>
+                        <span class="leitos-status">34 / 34</span>
                     </div>
                     <div class="barra-progresso-bg">
                         <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
@@ -392,16 +392,16 @@
                         <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
                     </div>
                 </div>
-                                <div class="card status-alerta">
+                                <div class="card status-critico">
                     <div class="card-header">
-                        <span class="setor-nome">CLÍNICA MÉDICA</span>
+                        <span class="setor-nome">UTI ADULTO - B</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">97.06%</span>
-                        <span class="leitos-status">33 / 34</span>
+                        <span class="porcentagem">100%</span>
+                        <span class="leitos-status">8 / 8</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="97.06%" width="97.06%"></div>
+                        <div class="barra-progresso-fill" data-width="100%" width="100%"></div>
                     </div>
                 </div>
                                 <div class="card status-alerta">
@@ -504,11 +504,11 @@
                         <span class="setor-nome">PAGO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">220%</span>
-                        <span class="leitos-status">22 / 10</span>
+                        <span class="porcentagem">230%</span>
+                        <span class="leitos-status">23 / 10</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="220%" width="220%"></div>
+                        <div class="barra-progresso-fill" data-width="230%" width="230%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -516,11 +516,11 @@
                         <span class="setor-nome">CENTRO OBSTÉTRICO - SALA DE ADMISSÃO</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">125%</span>
-                        <span class="leitos-status">5 / 4</span>
+                        <span class="porcentagem">150%</span>
+                        <span class="leitos-status">6 / 4</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="125%" width="125%"></div>
+                        <div class="barra-progresso-fill" data-width="150%" width="150%"></div>
                     </div>
                 </div>
                                 <div class="card status-critico">
@@ -540,23 +540,11 @@
                         <span class="setor-nome">CGBP - CASA DA GESTANTE BEBÊ E PUÉRPERA</span>
                     </div>
                     <div class="card-body">
-                        <span class="porcentagem">51.61%</span>
-                        <span class="leitos-status">16 / 31</span>
+                        <span class="porcentagem">48.39%</span>
+                        <span class="leitos-status">15 / 31</span>
                     </div>
                     <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="51.61%" width="51.61%"></div>
-                    </div>
-                </div>
-                                <div class="card status-estavel">
-                    <div class="card-header">
-                        <span class="setor-nome">POSTO DE SUPORTE AMBULATORIAL</span>
-                    </div>
-                    <div class="card-body">
-                        <span class="porcentagem">50%</span>
-                        <span class="leitos-status">3 / 6</span>
-                    </div>
-                    <div class="barra-progresso-bg">
-                        <div class="barra-progresso-fill" data-width="50%" width="50%"></div>
+                        <div class="barra-progresso-fill" data-width="48.39%" width="48.39%"></div>
                     </div>
                 </div>
                                 <div class="card status-estavel">
@@ -571,12 +559,24 @@
                         <div class="barra-progresso-fill" data-width="42.86%" width="42.86%"></div>
                     </div>
                 </div>
+                                <div class="card status-estavel">
+                    <div class="card-header">
+                        <span class="setor-nome">POSTO DE SUPORTE AMBULATORIAL</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="porcentagem">33.33%</span>
+                        <span class="leitos-status">2 / 6</span>
+                    </div>
+                    <div class="barra-progresso-bg">
+                        <div class="barra-progresso-fill" data-width="33.33%" width="33.33%"></div>
+                    </div>
+                </div>
                         </section>
 
     </main>
     <div class="informacoes">
         <strong>Desenvolvido com 🧠 na USID/SETISD/SUP do HU-UFGD</strong>
-        <small>Atualizado em: 29/12/2026 17:15:00</small>
+        <small>Atualizado em: 29/12/2026 17:30:00</small>
     </div>
 
     <div id="refresh-progress">
